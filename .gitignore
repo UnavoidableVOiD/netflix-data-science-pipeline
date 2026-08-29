@@ -1,31 +1,32 @@
-# Byte-compiled / optimized / DLL files
+# ─── Python ───────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
 
-# Jupyter Notebook checkpoints
+# ─── Jupyter ──────────────────────────────────────────
 .ipynb_checkpoints
 */.ipynb_checkpoints/*
 
-# IPython
-profile_default/
-ipython_config.py
-
-# Virtual Environments
+# ─── Virtual Environments ─────────────────────────────
 .venv/
 venv/
 ENV/
 env/
 .env/
 
-# Local configuration files
+# ─── Node / npm ───────────────────────────────────────
+node_modules/
+dist/
+.cache/
+*.local
+
+# ─── Environment & Secrets ────────────────────────────
 .env
 .env.local
+.env.*.local
 
-# Editor / IDE configurations
+# ─── Editor / IDE ─────────────────────────────────────
 .vscode/
 .idea/
 *.suo
@@ -34,7 +35,7 @@ env/
 *.sln
 *.sw?
 
-# OS metadata
+# ─── OS Metadata ──────────────────────────────────────
 .DS_Store
 .DS_Store?
 ._*
@@ -42,3 +43,26 @@ env/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# ─── IPython ──────────────────────────────────────────
+profile_default/
+ipython_config.py
+
+# ─── Large data files ─────────────────────────────────
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# ─── Build / compiled ─────────────────────────────────
+*.egg-info/
+*.egg
+build/
+*.spec
+
+# ─── Logs ─────────────────────────────────────────────
+*.log
+logs/
