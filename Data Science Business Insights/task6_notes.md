@@ -6,7 +6,7 @@
 
 ## Project Summary
 
-This task represents the culmination of the full data science pipeline built across Tasks 1–5 of the internship project. It synthesizes outputs from data cleaning, EDA, recommendation systems, trend forecasting, and ML classification into a single, unified interactive dashboard.
+This task represents the culmination of the full data science pipeline built across Tasks 1–5 of the project. It synthesizes outputs from data cleaning, EDA, recommendation systems, trend forecasting, and ML classification into a single, unified interactive dashboard.
 
 ---
 

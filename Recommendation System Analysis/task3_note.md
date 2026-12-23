@@ -3,7 +3,7 @@
 **Description:** Develop a content-based recommendation model using TF-IDF vectorization and Cosine Similarity on Netflix title metadata.
 
 
-# Data Science Internship — Task 3: Recommendation System Analysis Notes
+# Netflix Data Science — Task 3: Recommendation System Analysis Notes
 
 ## 1. Executive Summary
 This document records the architectural design, feature engineering decisions, text vectorization workflow, and qualitative evaluation of the **Content-Based Recommendation Engine** built for Task 3.
