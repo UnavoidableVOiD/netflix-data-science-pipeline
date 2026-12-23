@@ -1,4 +1,4 @@
-# Data Science Internship — Task 2: Exploratory Data Analysis (EDA) Notes
+# Netflix Data Science — Task 2: Exploratory Data Analysis (EDA) Notes
 
 ## 1. Executive Summary
 This document outlines the analytical methodology, statistical observations, visual findings, and strategic catalog insights gathered during **Task 2 (Exploratory Data Analysis)** on the preprocessed Netflix dataset (`cleaned_netflix_dataset.csv`).

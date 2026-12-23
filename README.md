@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📊 Netflix Data Science Internship Project
+# 📊 Netflix Data Science Project
 
 **A complete end-to-end data science pipeline — from raw CSV to interactive ML-powered dashboard.**
 
@@ -149,5 +149,5 @@ npm run dev
 ---
 
 <div align="center">
-  <sub>Built as part of a Data Science Internship — End-to-End ML Pipeline & Dashboard Project</sub>
+  <sub>End-to-End ML Pipeline & Dashboard Project</sub>
 </div>
